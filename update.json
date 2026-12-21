@@ -1,6 +1,6 @@
 {
   "version": "2.1",
-  "versionCode": 20261221,
-  "zipUrl": "",
-  "changelog": "https://github.com/aacc114/TurboKit/releases/download/test/test.txt"
+  "versionCode": 20261222,
+  "zipUrl": "https://github.com/aacc114/TurboKit/releases/download/v2.1-20261222/TurboKit-v2.1-20261222.zip",
+  "changelog": "https://github.com/aacc114/TurboKit/releases/download/v2.1-20261222/changelog.md"
 }
